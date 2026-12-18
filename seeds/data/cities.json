@@ -1,0 +1,20 @@
+[
+  {
+    "id": "city-mumbai",
+    "name": "Mumbai",
+    "state": "Maharashtra",
+    "country": "India"
+  },
+  {
+    "id": "city-delhi",
+    "name": "New Delhi",
+    "state": "Delhi",
+    "country": "India"
+  },
+  {
+    "id": "city-bengaluru",
+    "name": "Bengaluru",
+    "state": "Karnataka",
+    "country": "India"
+  }
+]

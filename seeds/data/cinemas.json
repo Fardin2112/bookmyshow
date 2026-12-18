@@ -1,0 +1,26 @@
+[
+  {
+    "id": "cinema-mumbai-central",
+    "cityId": "city-mumbai",
+    "name": "Sample Central Cinema",
+    "address": "Demo address, Mumbai"
+  },
+  {
+    "id": "cinema-mumbai-west",
+    "cityId": "city-mumbai",
+    "name": "Sample West Cinema",
+    "address": "Demo address, Mumbai West"
+  },
+  {
+    "id": "cinema-delhi-central",
+    "cityId": "city-delhi",
+    "name": "Sample Capital Cinema",
+    "address": "Demo address, New Delhi"
+  },
+  {
+    "id": "cinema-bengaluru-central",
+    "cityId": "city-bengaluru",
+    "name": "Sample Garden Cinema",
+    "address": "Demo address, Bengaluru"
+  }
+]

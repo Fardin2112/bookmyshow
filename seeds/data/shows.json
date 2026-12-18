@@ -1,0 +1,90 @@
+[
+  {
+    "id": "show-1-1",
+    "cinemaId": "cinema-mumbai-central",
+    "movieTitle": "A New Horizon (Demo)",
+    "language": "English",
+    "format": "2D",
+    "startsAt": "2027-01-15T12:00:00+05:30",
+    "durationMinutes": 120,
+    "price": 250,
+    "currency": "INR"
+  },
+  {
+    "id": "show-1-2",
+    "cinemaId": "cinema-mumbai-central",
+    "movieTitle": "The Last Train (Demo)",
+    "language": "Hindi",
+    "format": "2D",
+    "startsAt": "2027-01-15T15:00:00+05:30",
+    "durationMinutes": 120,
+    "price": 300,
+    "currency": "INR"
+  },
+  {
+    "id": "show-2-1",
+    "cinemaId": "cinema-mumbai-west",
+    "movieTitle": "A New Horizon (Demo)",
+    "language": "English",
+    "format": "2D",
+    "startsAt": "2027-01-15T12:00:00+05:30",
+    "durationMinutes": 120,
+    "price": 250,
+    "currency": "INR"
+  },
+  {
+    "id": "show-2-2",
+    "cinemaId": "cinema-mumbai-west",
+    "movieTitle": "The Last Train (Demo)",
+    "language": "Hindi",
+    "format": "2D",
+    "startsAt": "2027-01-15T15:00:00+05:30",
+    "durationMinutes": 120,
+    "price": 300,
+    "currency": "INR"
+  },
+  {
+    "id": "show-3-1",
+    "cinemaId": "cinema-delhi-central",
+    "movieTitle": "A New Horizon (Demo)",
+    "language": "English",
+    "format": "2D",
+    "startsAt": "2027-01-15T12:00:00+05:30",
+    "durationMinutes": 120,
+    "price": 250,
+    "currency": "INR"
+  },
+  {
+    "id": "show-3-2",
+    "cinemaId": "cinema-delhi-central",
+    "movieTitle": "The Last Train (Demo)",
+    "language": "Hindi",
+    "format": "2D",
+    "startsAt": "2027-01-15T15:00:00+05:30",
+    "durationMinutes": 120,
+    "price": 300,
+    "currency": "INR"
+  },
+  {
+    "id": "show-4-1",
+    "cinemaId": "cinema-bengaluru-central",
+    "movieTitle": "A New Horizon (Demo)",
+    "language": "English",
+    "format": "2D",
+    "startsAt": "2027-01-15T12:00:00+05:30",
+    "durationMinutes": 120,
+    "price": 250,
+    "currency": "INR"
+  },
+  {
+    "id": "show-4-2",
+    "cinemaId": "cinema-bengaluru-central",
+    "movieTitle": "The Last Train (Demo)",
+    "language": "Hindi",
+    "format": "2D",
+    "startsAt": "2027-01-15T15:00:00+05:30",
+    "durationMinutes": 120,
+    "price": 300,
+    "currency": "INR"
+  }
+]
